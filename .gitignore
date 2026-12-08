@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS / editor clutter
+.DS_Store
+
+@"
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
