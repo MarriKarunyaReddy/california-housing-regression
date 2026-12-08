@@ -29,3 +29,7 @@ rf_mae = mean_absolute_error(y_test, rf_preds)
 
 print(f"LinearRegression Test MAE: {lin_mae:.4f} (approx. ${lin_mae * 100_000:,.0f})")
 print(f"RandomForest     Test MAE: {rf_mae:.4f} (approx. ${rf_mae * 100_000:,.0f})")
+
+importances = pd.Series(rf_model.feature_importances_, index=X.columns).sort_values(ascending=False)
+print("\nFeature Importances:")
+print(importances.round(4))
